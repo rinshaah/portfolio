@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- particles.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<style>
+  #particles-js {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    top: 0;
+    left: 0;
+  }
+</style>
+
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/tagcloud@2.2.0/dist/TagCloud.min.js"></script>
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rinsha K | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    #skill-cloud span {
+  font-size: 1.1rem;
+  color: #22c55e;
+  font-weight: 600;
+}
+
+  </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  <!-- Navigation -->
+
+
+  <!-- Hero -->
+ 
+  <section id="home" class="relative h-screen flex items-center justify-center px-4 bg-gray-900 overflow-hidden">
+  
+  <!-- Background Particles -->
+  <div id="particles-js" class="absolute inset-0"></div>
+
+  <!-- Top-Right Social Icons + Portfolio -->
+<div class="absolute top-6 right-6 z-50 flex items-center gap-3 text-white text-sm gap-8">
+
+  <!-- Icons with Links -->
+  <a href="https://www.instagram.com/riinnshaah" target="_blank" class="hover:text-pink-400">
+    <i class="fab fa-instagram text-xl"></i>
+  </a>
+  <a href="https://github.com/rinshaah" target="_blank" class="hover:text-gray-400">
+    <i class="fab fa-github text-xl"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/rinsha-k-402791295?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="hover:text-blue-400">
+    <i class="fab fa-linkedin text-xl"></i>
+  </a>
+  <a href="mailto:rinsha355@gmail.com" target="_blank" class="hover:text-green-400">
+    <i class="fas fa-envelope text-xl"></i>
+  </a>
+  <a href="https://leetcode.com/Rinshaaa" target="_blank" class="hover:text-yellow-400">
+    <i class="fas fa-code text-xl"></i>
+  </a>
+
+  <!-- Portfolio Text -->
+  <span class="tracking-widest uppercase text-gray-400 mr-6">Portfolio</span>
+</div>
+
+
+  <!-- Main Hero Content -->
+  <div class="relative z-10 flex flex-col items-center text-center">
+
+    <!-- Profile Image -->
+    <img src="./images/rinshaimg.jpg" alt="Rinsha K"
+         class="w-36 h-36 md:w-44 md:h-44 rounded-full shadow-lg mb-4" />
+     
+    <!-- Text Below Image -->
+    
+<div>
+        <h6 class="text-base font-bold text-gray-400" style="font-family:Courier New, monospace">
+  hi, its me
+</h6>
+
+      <h2 class="text-4xl md:text-5xl font-bold mb-2">Rinsha</h2>
+      
+      
+      <div class="flex justify-center mt-4">
+      <div class="text-sm font-semibold text-gray-400 flex items-center">
+  <span class="text-base font-bold text-white-400 "  >I am&nbsp;</span>
+  <span id="typed-text" class="text-green-400 font-bold inline-block text-nowrap"></span>
+</div>
+</div>
+ <!-- Action Buttons -->
+
+ <div class="mt-6 flex gap-4 flex-wrap justify-center">
+    <a href="#about" class="px-5 py-2 text-sm font-semibold bg-green-500 text-white rounded-full shadow-md hover:bg-green-600 transition">
+      About Me
+    </a>
+    <a href="#projects" class="px-5 py-2 text-sm font-semibold border border-green-500 text-green-500 rounded-full hover:bg-green-500 hover:text-white transition">
+      My Projects
+    </a>
+  </div>
+ 
+  
+
+</div>
+ <a href="#contact" class="mt-4 text-sm font-semibold text-white hover:text-gray-400 transition">
+    Say Hello!
+  </a>
+
+  </div>
+
+
+  
+
+</section>
+
+
+<!-- About -->
+  
+
+<section id="about" class="py-20 px-6 md:px-16 bg-gray-900 text-white">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start justify-between gap-10">
+
+    <!-- Left Side: Heading + Description -->
+    <div class="md:w-1/2 text-left">
+      <h2 class="text-4xl md:text-3xl font-bold text-white mb-4">About Me</h2>
+
+      <p class="text-gray-300 text-sm md:text-base leading-relaxed mb-6">
+        I'm Rinsha, a second-year Computer Science and Engineering student at MEA Engineering College, passionate about crafting clean, responsive web interfaces. I’ve built several projects using HTML, CSS, Bootstrap, Tailwind CSS, and Figma — and I’m currently diving deeper into JavaScript and React.js to bring interactivity and real-world functionality into my designs.
+        <br><br>
+        I enjoy turning ideas into real, usable websites that feel good to use and look visually appealing. Whether it's designing a UI in Figma or coding it from scratch, I love the creative and logical process that web development offers.
+        <br><br>
+        I’m continuously learning and always excited to explore new tools, libraries, and challenges in tech.
+      </p>
+
+    </div>
+
+  <!-- Right Side: Circular Progress Skills -->
+<div id="skills" class="md:w-1/2 flex flex-wrap justify-center gap-8">
+
+ <!-- Skill Tags Floating Animation -->
+<!-- HTML -->
+<div class="skills-container">
+  
+  <ul class="skill-bubbles">
+    <li class="bubble bg-green-500 text-white" style="top:0%; left:40%;">HTML</li>       <!-- top center -->
+    <li class="bubble bg-green-500 text-white" style="top:10%; left:10%;">CSS</li>       <!-- top left -->
+    <li class="bubble bg-green-500 text-white" style="top:80%; left:55%;">JavaScript</li> <!-- bottom right -->
+    <li class="bubble bg-green-500 text-white" style="top:45%; left:30%;">QGIS</li>     <!-- center -->
+    <li class="bubble bg-green-500 text-white" style="top:55%; left:10%;">C</li>   <!-- bottom left -->
+    <li class="bubble bg-green-500 text-white" style="top:30%; left:80%;">Python</li>    <!-- top right -->
+    <li class="bubble bg-green-500 text-white" style="top:20%; left:30%;">Research Skills</li> <!-- center bottom -->
+    <li class="bubble bg-green-500 text-white" style="top:35%; left:10%;">Figma</li>     <!-- center left -->
+    <li class="bubble bg-green-500 text-white" style="top:10%; left:60%;">Tailwind Css</li> <!-- top right -->
+    <li class="bubble bg-green-500 text-white" style="top:40%; left:55%;">MySQL</li> <!-- center right -->
+    <li class="bubble bg-green-500 text-white" style="top:75%; left:15%;">Bootstrap</li>
+    <li class="bubble bg-green-500 text-white" style="top:60%; left:45%;">Google Earth engine</li>
+    <li class="bubble bg-green-500 text-white" style="top:55%; left:85%;">Java</li>
+  </ul>
+
+
+
+
+<style>
+.skills-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Bubble style */
+.bubble {
+  position: absolute;
+  /* background: rgb(116, 214, 116);
+  color: white; */
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  white-space: nowrap;
+  user-select: none;
+  animation: float 3s infinite ease-in-out alternate;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(10px); }
+}
+</style>
+
+</div>
+
+
+</div>
+  </div>
+</section>
+
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 px-4 bg-gray-900">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-8">Projects</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Project Card -->
+        <!-- Construction Management Website -->
+<div class="bg-gray-800 p-6 rounded-lg shadow hover:shadow-xl transition" data-aos="fade-up">
+  <h3 class="text-xl font-semibold mb-2">Construction Management Website</h3>
+  <p class="text-gray-400 mb-4">Developed during internship at Tefora using Figma, Bootstrap & TailwindCSS. Focused on responsive layout and business-aligned design.</p>
+  <a href="https://github.com/rinshaah/construction.git" target="_blank" class="text-blue-400 hover:underline">View Code</a>
+</div>
+
+<!-- Real Estate Listing UI -->
+<div class="bg-gray-800 p-6 rounded-lg shadow hover:shadow-xl transition" data-aos="fade-up">
+  <h3 class="text-xl font-semibold mb-2">Real Estate Listing UI</h3>
+  <p class="text-gray-400 mb-4">Figma-based UI prototype featuring location filters, responsive layout, and agent contact integration.</p>
+  <a href="https://master--statuesque-nasturtium-ea1250.netlify.app/" target="_blank" class="text-blue-400 hover:underline">Live Demo</a>
+</div>
+
+<!-- Employee Payroll System -->
+<div class="bg-gray-800 p-6 rounded-lg shadow hover:shadow-xl transition" data-aos="fade-up">
+  <h3 class="text-xl font-semibold mb-2">Employee Payroll System</h3>
+  <p class="text-gray-400 mb-4">Java Swing desktop app that calculates salary, deductions, and bonuses. Includes data input and report generation.</p>
+  <a href="https://github.com/rinshaah/Employeepayroll.git" target="_blank" class="text-blue-400 hover:underline">View Code</a>
+</div>
+
+<!-- Facebook Front Page Clone -->
+<div class="bg-gray-800 p-6 rounded-lg shadow hover:shadow-xl transition" data-aos="fade-up">
+  <h3 class="text-xl font-semibold mb-2">Facebook Front Page Clone</h3>
+  <p class="text-gray-400 mb-4">A static front-end replica of Facebook using HTML, CSS, and JavaScript. Improved layout, responsiveness, and visual accuracy.</p>
+  <a href="https://github.com/rinshaah/facebook.git" target="_blank" class="text-blue-400 hover:underline">View Code</a>
+</div>
+
+<!-- Personal Portfolio Website (V1) -->
+<div class="bg-gray-800 p-6 rounded-lg shadow hover:shadow-xl transition" data-aos="fade-up">
+  <h3 class="text-xl font-semibold mb-2">Personal Portfolio Website (V1)</h3>
+  <p class="text-gray-400 mb-4">First version of my personal portfolio, designed with HTML, CSS, and Bootstrap. Clean and responsive layout.</p>
+  <a href="https://poetic-yeot-a67e19.netlify.app/" target="_blank" class="text-blue-400 hover:underline">Live Demo</a>
+</div>
+
+<!-- Demo Website (Mini Project) -->
+<div class="bg-gray-800 p-6 rounded-lg shadow hover:shadow-xl transition" data-aos="fade-up">
+  <h3 class="text-xl font-semibold mb-2">Demo Web Project</h3>
+  <p class="text-gray-400 mb-4">A basic web layout using HTML and CSS for practicing frontend design structure and deployment.</p>
+  <a href="https://github.com/rinshaah/demo.git" target="_blank" class="text-blue-400 hover:underline">View Code</a>
+</div>
+
+
+
+        <!-- Add more project cards below the same way -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-4 bg-gray-800">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">Contact</h2>
+      <p class="text-gray-300 mb-6">Let’s connect! You can reach me through:</p>
+      <p class="text-blue-400">📧 rinsha355@gmail.com</p>
+      <p class="text-blue-400">🔗 <a href="https://www.linkedin.com/in/rinsha-k-402791295/" target="_blank" class="hover:underline">LinkedIn</a> | <a href="https://github.com/rinshaah" target="_blank" class="hover:underline">GitHub</a></p>
+    </div>
+  </section>
+  <!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,      // animation duration
+    once: true,         // animate only once
+  });
+</script>
+<script>
+particlesJS("particles-js", {
+  "particles": {
+    "number": {
+      "value": 80,
+      "density": { "enable": true, "value_area": 800 }
+    },
+    "color": { "value": "#ffffff" },
+    "shape": {
+      "type": "circle",
+      "stroke": { "width": 0, "color": "#000" },
+      "polygon": { "nb_sides": 5 }
+    },
+    "opacity": {
+      "value": 0.5,
+      "random": false
+    },
+    "size": {
+      "value": 3,
+      "random": true
+    },
+    "line_linked": {
+      "enable": true,
+      "distance": 150,
+      "color": "#22c55e",   /* green lines */
+      "opacity": 0.4,
+      "width": 1
+    },
+    "move": {
+      "enable": true,
+      "speed": 2,
+      "direction": "none",
+      "random": false,
+      "straight": false,
+      "out_mode": "out",
+      "attract": { "enable": false }
+    }
+  },
+  "interactivity": {
+    "detect_on": "canvas",
+    "events": {
+      "onhover": { "enable": true, "mode": "repulse" }, 
+      "onclick": { "enable": true, "mode": "push" },
+      "resize": true
+    },
+    "modes": {
+      "repulse": { "distance": 100, "duration": 0.4 },
+      "push": { "particles_nb": 4 }
+    }
+  },
+  "retina_detect": true
+});
+</script>
+
+<script>
+  var typed = new Typed('#typed-text', {
+    strings: ['an Artist.', 'a Developer.', 'a Designer.'],
+    typeSpeed: 60,
+    backSpeed: 40,
+    backDelay: 1500,
+    loop: true
+  });
+</script>
+
+
+<script>
+const skills = ["HTML","CSS","JavaScript","React","Node.js","Python","Machine Learning","UI/UX","Photoshop","Illustrator"];
+
+const container = document.getElementById('skills-container'); // target specific container
+const placedPositions = [];
+
+skills.forEach(skill => {
+  const bubble = document.createElement('div');
+  bubble.className = 'bubble';
+  bubble.textContent = skill;
+
+  let attempts = 0;
+  let maxAttempts = 100;
+  let pos = {};
+
+  do {
+    pos.top = Math.random() * 80;
+    pos.left = Math.random() * 80;
+    attempts++;
+  } while (isOverlapping(pos) && attempts < maxAttempts);
+
+  bubble.style.top = pos.top + '%';
+  bubble.style.left = pos.left + '%';
+  bubble.style.animationDuration = (2 + Math.random()*2) + 's';
+
+  placedPositions.push({top: pos.top, left: pos.left});
+  container.appendChild(bubble);
+});
+
+function isOverlapping(pos) {
+  for (let p of placedPositions) {
+    let dx = (p.left - pos.left) * container.offsetWidth / 100;
+    let dy = (p.top - pos.top) * container.offsetHeight / 100;
+    let distance = Math.sqrt(dx*dx + dy*dy);
+    if(distance < 100) return true; 
+  }
+  return false;
+}
+</script>
+
+
+
+
+
+</body>
+</html>
